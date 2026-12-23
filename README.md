@@ -2,7 +2,7 @@
 
 > ボタンにカーソルが入った辺からフィルが方向性を持って広がり、抜けた辺へ引いていく。クリックすればその位置から矩形リップルが弾ける。円ではなく矩形の、硬質な幾何フィードバック。
 
-**Live demo**: `./index.html`
+**Live demo**: https://torifo.github.io/animation-rect-ripple/
 
 ## 概要
 

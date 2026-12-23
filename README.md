@@ -117,4 +117,6 @@ pointerdown 座標に矩形 `.rr-ripple` を生成し `scale(0→48)`+フェー�
 
 ## ライセンス
 
+[MIT](LICENSE) © 2026 torifo
+
 ANIMATION DESIGN STUDY の一部として公開（コピペ自由）。
